@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Circuit & Root — Save the Environment through Robotics and AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+  <div class="label"><img src="logo (1).png" alt="Logo MTsN 44"></div>
+  <ul>
+    <li><a href="#beranda">Home</a></li>
+    <li><a href="#tentang">Tema</a></li>
+    <li><a href="#sdg">SDGs</a></li>
+    <li><a href="#simulasi">Simulasi</a></li>
+  </ul>
+</nav>
+</header>
+
+<section class="hero" id="beranda">
+  <div>
+    <p class="penyanggaJudul">Creative Coding Competition — Senior Category</p>
+    <h1>Menyelamatkan Lingkungan dengan Robotik dan Kecerdasan Buatan</h1>
+    <p>Menyelesaikan masalah dengan robotika dan kecerdasan buatan untuk menjaga bumi kita.</p>
+    <a class="cta" href="#sdg">Lihat Tujuan SDGs ↓</a>
+  </div>
+
+</section>
+
+<section class="about" id="tentang">
+<div class="pemungkus">
+<div><p class="penyanggaJudul">Sebuah Ide Besar</p><h2>Ketika Masalah Mendapatkan Solusi</h2></div>
+<p>Bumi tidak memerlukan lebih banyak perangkat—Bumi memerlukan perangkat yang sesuai. Proyek ini melihat robotika dan kecerdasan buatan (AI) sebagai akar baru: mengalirkan data seperti akar yang mengalirkan air, sambil mendukung enam Tujuan Pembangunan Berkelanjutan yang paling penting bagi lingkungan kita. Setiap simbol di bawah ini menggambarkan satu jalur solusi konkret.</p>
+</div>
+</section>
+
+<section id="sdg">
+<div class="pemungkus">
+<p class="penyanggaJudul">Fokus Proyek</p>
+<h2>Enam Tujuan, Satu Sistem</h2>
+<div class="sdg-grid" id="sdgGrid">
+<div class="kartu"><p class="nomor">SDG 07</p><h3>Energi Bersih yang Terjangkau</h3><p>Meningkatkan persentase energi terbarukan secara global pada tahun 2030.</p><p class="idea">→ Listrik bertenaga surya pintar diperbanyak sampai 2030.</p></div>
+<div class="kartu"><p class="nomor">SDG 09</p><h3>Industri, Inovasi, & Infrastruktur</h3><p>Mengembangkan infrastruktur yang berkelanjutan, tangguh, dan inklusif.</p><p class="idea">→ Sensor IoT pada gedung sekolah digunakan untuk memantau dan mendeteksi air & listrik.</p></div>
+<div class="kartu"><p class="nomor">SDG 12</p><h3>Konsumsi & Produksi Bertanggung Jawab</h3><p>Mengurangi sampah lewat penyortiran otomatis.</p><p class="idea">→ Robot dapat digunakan untuk pemilahan sampah secara otomatis.</p></div>
+<div class="kartu"><p class="nomor">SDG 13</p><h3>Penanganan Perubahan Iklim</h3><p>Mengambil tindakan segera untuk memerangi perubahan iklim dan dampaknya.</p><p class="idea">→ Stasiun sensor kadar udara dengan perkiraan kecerdasan buatan.</p></div>
+<div class="kartu"><p class="nomor">SDG 14</p><h3>Ekosistem Perairan</h3><p>Menjaga dan melindungi sungai dan laut dari sampah plastik.</p><p class="idea">→ Robot air yang mendeteksi & mengumpulkan sampah di sungai.</p></div>
+<div class="kartu"><p class="nomor">SDG 15</p><h3>Ekosistem Daratan</h3><p>Memantau hutan dan lahan hijau sekolah.</p><p class="idea">→ Analisis citra kecerdasan buatan untuk penemuan dini deforestasi lokal.</p></div>
+</div>
+</div>
+</section>
+
+<section id="simulasi">
+<div class="sim pemungkus">
+<p class="penyanggaJudul">Simulasi Dampak</p>
+<h2>Sebelum & Sesudah Robotika dan AI</h2>
+<div class="toggle-row">
+<button class="toggle" id="simToggle" aria-label="Alihkan simulasi"></button>
+<span class="toggle-label" id="simLabel">Sistem Konvensional</span>
+</div>
+<div class="statistik-grid" id="statistikGrid">
+<div class="statistik"><div class="val" id="s1">32%</div><div class="lbl">Efisiensi Energi</div></div>
+<div class="statistik"><div class="val" id="s2">180kg</div><div class="lbl">Sampah Tak Terkelola/Bulan</div></div>
+<div class="statistik"><div class="val" id="s3">6 jam</div><div class="lbl">Waktu Deteksi Masalah</div></div>
+</div>
+<div class="counters">
+<div><div class="val" data-target="87" data-suffix="%">0%</div><div class="lbl">Efisiensi maksimal dengan AI</div></div>
+<div><div class="val" data-target="1200" data-suffix="kg">0kg</div><div class="lbl">Sampah terkelola/tahun</div></div>
+<div><div class="val" data-target="24" data-suffix=" jam">0 jam</div><div class="lbl">Pemantauan otomatis</div></div>
+</div>
+</div>
+</section>
+
+<footer>
+ <div class="pemungkus">
+ <div class="logos"><img src="logo (1).png" alt="Logo MTsN 44 Jakarta Timur"><img src="adiwiyata (1).png" alt="Logo Adiwiyata"></div>
+ <p>Dibuat untuk Creative Coding Competition — Menyelamatkan lingkungan dengan robotik dan kecerdasan buatan</p>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in-view')), {threshold:.15});
+document.querySelectorAll('.kartu').forEach(c => io.observe(c));
+
+const counters = document.querySelectorAll('.counters .val');
+const cIo = new IntersectionObserver(es => es.forEach(e => {
+if(!e.isIntersecting) return;
+const el = e.target, target = +el.dataset.target, suffix = el.dataset.suffix || '';
+let n = 0; const step = Math.max(1, Math.round(target/40)); 
+const t = setInterval(() => { 
+  n += step; 
+  if(n >= target){n = target; clearInterval(t);} 
+  el.textContent = n + suffix; 
+}, 25);
+cIo.unobserve(el);
+}, {threshold:.4}));
+counters.forEach(c => cIo.observe(c));
+
+const data = {
+  off: {s1:'32%', s2:'180kg', s3:'6 jam', label:'Sistem Konvensional'},
+  on:  {s1:'87%', s2:'22kg', s3:'8 menit', label:'Robotika + AI'}
+};
+const toggle = document.getElementById('simToggle');
+toggle.addEventListener('click', () => {
+  const isOn = toggle.classList.toggle('on');
+  const set = isOn ? data.on : data.off;
+  document.getElementById('s1').textContent = set.s1;
+  document.getElementById('s2').textContent = set.s2;
+  document.getElementById('s3').textContent = set.s3;
+  document.getElementById('simLabel').textContent = set.label;
+});
+</script>
+</body>
+</html>
